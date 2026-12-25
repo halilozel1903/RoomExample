@@ -8,7 +8,9 @@ A small list of people that shows how to read, add, change, delete and search ro
 
 ## Screenshots
 
-<!-- shots -->
+| People | Search | Edit |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/people.png" width="220" alt="People"> | <img src="docs/screenshots/search.png" width="220" alt="Search"> | <img src="docs/screenshots/edit.png" width="220" alt="Edit"> |
 
 ## The three parts of Room
 
